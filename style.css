@@ -1,0 +1,180 @@
+body {
+    background-color: rgba(153, 181, 222, 0.2);  /* Azul clarito similar al hover */
+    font-family: "Outfit", sans-serif;           /* Fuente simple y elegante */
+    color: #333333;                              /* Texto legible */
+    margin: 10px;
+    padding: 0;
+    line-height: 1.6;   
+}
+
+p::first-letter {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #7890B0;
+}
+
+
+.menu{
+    z-index: 1000;
+    position: fixed;
+
+    top: 0;
+    left:0;
+
+    width: 100%;
+    background-color: #7890B0;
+
+    padding: 10px;
+
+    display: flex;
+    gap: 80px;
+    justify-content: center;
+
+    font-family: "Outfit", sans-serif;
+    font-weight: 350;
+
+   
+   
+}
+
+
+.menu a{
+    text-decoration: none;
+    color:whitesmoke;
+    font-size: 18px;
+    padding: 14px 45px;           
+    border-radius: 10px;        
+    transition: background-color 0.3s; 
+    letter-spacing: 0.75px;
+}
+
+
+.menu a:hover {
+    background-color:#99B5DE;    
+    color:whitesmoke;
+}
+
+.menu a:focus {
+    outline: 2px solid #99B5DE;
+    background-color: rgba(153, 181, 222, 0.3);
+}
+
+.menu img{
+    width: 90px;
+    height: 43px;
+    vertical-align: middle;
+}
+
+#contenedor1 {
+    display: flex;                 /* Coloca hijos lado a lado */
+    align-items: center;           /* Centra verticalmente imagen y texto */
+    justify-content: center;       /* Centra el contenedor horizontalmente */
+    gap: 60px;                     /* Espacio entre imagen y texto */
+    width: 95%;                    /* Limita ancho del contenedor */
+    margin: 40px auto;             /* Centra el contenedor y separa de otras secciones */
+    max-height: 300px;
+
+    border: 1px solid #7890B0;           /* Bordes del mismo color que el menú */
+    border-radius: 20px;                  /* Bordes redondeados */
+    padding: 20px;                        /* Espacio interno */
+    background-color: rgba(255, 255, 255, 0.8);  /* Fondo blanco con 80% de opacidad */
+    backdrop-filter: blur(5px);           /* Opcional: efecto ligeramente borroso */
+}
+
+#contenedor1 img {
+    width: 25%;                    /* Imagen ocupa la mitad del ancho */
+    height: 350px;
+    border-radius: 10px;
+    margin-bottom: 60px;
+}
+
+#texto {
+    width: 70%;   /* Texto ocupa la otra mitad */
+    line-height: 1;   
+}
+
+#texto h2 {
+    text-align: left;            /* Centra el título dentro del div de texto */
+    margin-bottom: 20px;
+}
+
+#impresionismo::before {
+    content: "";
+    display: inline-block;
+    width: 50px;
+    height: 3px;
+    background-color: #7890B0;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+#La-Paleta-de-Colores-de-Monet::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: #7890B0;
+    margin-top: 5px;
+    border-radius: 2px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse; /* Une los bordes */
+    margin: 20px 0;
+    font-family: "Outfit", sans-serif;
+}
+
+table th, table td {
+    border: 1px solid #7890B0; /* Bordes de color similar al menú */
+    padding: 10px;
+    text-align: left;
+}
+
+table th {
+    background-color: #99B5DE; /* Color de encabezado */
+    color: white;
+    font-weight: 600;
+}
+
+
+.tarjeta {
+    width: 300px;
+    height: 400px;
+    position: relative;
+    margin: 20px;
+    display: inline-block;
+    vertical-align: top;
+    cursor: pointer; /* Indica que se puede hacer click */
+}
+
+.tarjeta .frente,
+.tarjeta .atras {
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: opacity 0.5s;
+}
+
+.tarjeta .atras {
+    opacity: 0; /* Oculta la parte de atrás por defecto */
+}
+
+/* Pseudo-clase active para “dar la vuelta” al hacer click */
+.tarjeta:active .frente {
+    opacity: 0;
+}
+
+.tarjeta:active .atras {
+    opacity: 1;
+}
+
+.tarjeta img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
